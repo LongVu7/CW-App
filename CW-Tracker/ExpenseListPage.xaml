@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CW_Tracker.ExpenseListPage"
+             Title="ExpenseListPage">
+    <Grid RowDefinitions="Auto, *">
+
+        <Button Grid.Row="0" 
+                Text="+ Add New Expense" 
+                Margin="16" 
+                BackgroundColor="#0078D4" 
+                TextColor="White"
+                CornerRadius="8"
+                Clicked="OnAddNewExpenseClicked"/>
+
+        <CollectionView Grid.Row="1" x:Name="ExpensesCollection" Margin="8">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Margin="8,4" Padding="12" StrokeThickness="0" BackgroundColor="White">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="8" />
+                        </Border.StrokeShape>
+                        <Border.Shadow>
+                            <Shadow Brush="Black" Offset="0,2" Radius="4" Opacity="0.1" />
+                        </Border.Shadow>
+
+                        <Grid ColumnDefinitions="*, Auto, Auto" RowDefinitions="Auto, Auto">
+
+
+                            <Label Grid.Row="0" Grid.Column="0" Text="{Binding ExpenseCode, StringFormat='Name: {0}'}" FontAttributes="Bold" />
+                            <Label Grid.Row="1" Grid.Column="0" Text="{Binding Amount, StringFormat='Amount: ${0:F2}'}" TextColor="Green" />
+
+
+                            <Button Grid.Row="0" Grid.RowSpan="2" Grid.Column="1" 
+                                    Text="Edit" 
+                                    Padding="10,0" Margin="4,0" HeightRequest="35"
+                                    BackgroundColor="#FFC107" TextColor="Black"
+                                    CommandParameter="{Binding .}"
+                                    Clicked="OnEditExpenseClicked" />
+
+                            <Button Grid.Row="0" Grid.RowSpan="2" Grid.Column="2" 
+                                    Text="Delete" 
+                                    Padding="10,0" Margin="4,0" HeightRequest="35"
+                                    BackgroundColor="#D32F2F" TextColor="White"
+                                    CommandParameter="{Binding .}"
+                                    Clicked="OnDeleteExpenseClicked" />
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\expenselistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\expenselistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\expenselistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\expenselistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\addexpensepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\addexpensepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\addexpensepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\addexpensepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\services\\localdatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\services\\localdatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\services\\firebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\services\\firebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|c:\\users\\longvu\\source\\repos\\cw-tracker\\cw-tracker\\cw-tracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{30AF5377-D169-F1D7-D125-069E42F5E85D}|CW-Tracker\\CW-Tracker.csproj|solutionrelative:cw-tracker\\cw-tracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 328,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LocalDatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\Services\\LocalDatabaseService.cs",
+              "RelativeDocumentMoniker": "CW-Tracker\\Services\\LocalDatabaseService.cs",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\Services\\LocalDatabaseService.cs",
+              "RelativeToolTip": "CW-Tracker\\Services\\LocalDatabaseService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwD8AAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:30:52.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\Models\\Expense.cs",
+              "RelativeDocumentMoniker": "CW-Tracker\\Models\\Expense.cs",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\Models\\Expense.cs",
+              "RelativeToolTip": "CW-Tracker\\Models\\Expense.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAkwCsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:25:37.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\App.xaml",
+              "RelativeDocumentMoniker": "CW-Tracker\\App.xaml",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\App.xaml",
+              "RelativeToolTip": "CW-Tracker\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T05:10:53.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddExpensePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\AddExpensePage.xaml.cs",
+              "RelativeDocumentMoniker": "CW-Tracker\\AddExpensePage.xaml.cs",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\AddExpensePage.xaml.cs",
+              "RelativeToolTip": "CW-Tracker\\AddExpensePage.xaml.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAwwFMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:50:00.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddExpensePage.xaml",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\AddExpensePage.xaml",
+              "RelativeDocumentMoniker": "CW-Tracker\\AddExpensePage.xaml",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\AddExpensePage.xaml",
+              "RelativeToolTip": "CW-Tracker\\AddExpensePage.xaml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-06T03:49:11.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExpenseListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\ExpenseListPage.xaml",
+              "RelativeDocumentMoniker": "CW-Tracker\\ExpenseListPage.xaml",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\ExpenseListPage.xaml*",
+              "RelativeToolTip": "CW-Tracker\\ExpenseListPage.xaml*",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-06T06:51:48.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExpenseListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\ExpenseListPage.xaml.cs",
+              "RelativeDocumentMoniker": "CW-Tracker\\ExpenseListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\ExpenseListPage.xaml.cs",
+              "RelativeToolTip": "CW-Tracker\\ExpenseListPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:53:23.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "CW-Tracker\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\Models\\Project.cs",
+              "RelativeToolTip": "CW-Tracker\\Models\\Project.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAD4vzAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:25:44.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FirebaseService.cs",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\Services\\FirebaseService.cs",
+              "RelativeDocumentMoniker": "CW-Tracker\\Services\\FirebaseService.cs",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\Services\\FirebaseService.cs",
+              "RelativeToolTip": "CW-Tracker\\Services\\FirebaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:17:09.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\MainPage.xaml",
+              "RelativeDocumentMoniker": "CW-Tracker\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\MainPage.xaml",
+              "RelativeToolTip": "CW-Tracker\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-06T03:45:01.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "CW-Tracker\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\MainPage.xaml.cs",
+              "RelativeToolTip": "CW-Tracker\\MainPage.xaml.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAowGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:46:51.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CW-Tracker.csproj",
+              "DocumentMoniker": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\CW-Tracker.csproj",
+              "RelativeDocumentMoniker": "CW-Tracker\\CW-Tracker.csproj",
+              "ToolTip": "C:\\Users\\longvu\\source\\repos\\CW-Tracker\\CW-Tracker\\CW-Tracker.csproj",
+              "RelativeToolTip": "CW-Tracker\\CW-Tracker.csproj",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-06T03:48:43.548Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 72,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

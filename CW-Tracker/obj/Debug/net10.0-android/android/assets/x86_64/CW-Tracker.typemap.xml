@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="CW-Tracker" mvid="dba0cb646d7c4042830b480112f2ec6a">
+  <java-to-managed>
+    <entry java-name="crc6484e05818b6bb758f/MainActivity" managed-name="CW_Tracker.MainActivity, CW-Tracker" managed-type-token-id="33554444" />
+    <entry java-name="crc6484e05818b6bb758f/MainApplication" managed-name="CW_Tracker.MainApplication, CW-Tracker" managed-type-token-id="33554445" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6484e05818b6bb758f/MainActivity" managed-name="CW_Tracker.MainActivity, CW-Tracker" managed-type-token-id="33554444" />
+    <entry java-name="crc6484e05818b6bb758f/MainApplication" managed-name="CW_Tracker.MainApplication, CW-Tracker" managed-type-token-id="33554445" />
+  </managed-to-java>
+</api>

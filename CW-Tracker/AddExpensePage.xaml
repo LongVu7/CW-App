@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CW_Tracker.AddExpensePage"
+             Title="AddExpensePage">
+    
+    
+    <ScrollView Padding="20">
+        <VerticalStackLayout Spacing="15">
+
+            <Label x:Name="lblProjectName" 
+                   FontSize="20" 
+                   FontAttributes="Bold" 
+                   TextColor="#333333" 
+                   Margin="0,0,0,10"/>
+
+            <Label Text="Expense Code" FontSize="14" TextColor="Black" Margin="0,0,0,-10" />
+            <Entry x:Name="entExpenseCode" 
+                   Placeholder="Expense Code (e.g., Exp-ID-1)" 
+                   ClearButtonVisibility="WhileEditing" />
+
+            <Label Text="Amount budget" FontSize="14" TextColor="Black" Margin="0,0,0,-10" />
+            <Grid ColumnDefinitions="*, *" ColumnSpacing="10">
+                <Entry Grid.Column="0" 
+                       x:Name="entAmount" 
+                       Placeholder="Amount" 
+                       Keyboard="Numeric" />
+
+                <Picker Grid.Column="1" x:Name="pckCurrency" Title="Select Currency">
+                    <Picker.ItemsSource>
+                        <x:Array Type="{x:Type x:String}">
+                            <x:String>GBP</x:String>
+                            <x:String>USD</x:String>
+                            <x:String>EUR</x:String>
+                            <x:String>VND</x:String>
+                        </x:Array>
+                    </Picker.ItemsSource>
+                </Picker>
+            </Grid>
+
+            <Label Text="Expense Date" FontSize="14" TextColor="Black" Margin="0,0,0,-10" />
+            <DatePicker x:Name="datePickerExpense" Format="dd/MM/yyyy" />
+
+            <Label Text="Type" FontSize="14" TextColor="Black" Margin="0,0,0,-10" />
+            <Picker x:Name="pckType" Title="Expense Type">
+                <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        <x:String>Travel</x:String>
+                        <x:String>Equipment</x:String>
+                        <x:String>Software</x:String>
+                        <x:String>Services</x:String>
+                        <x:String>Software/ Liences</x:String>
+                        <x:String>Labour costs</x:String>
+                        <x:String>Ultilities</x:String>
+                        <x:String>Miscellaneous</x:String>
+                        <x:String>Other</x:String>
+                    </x:Array>
+                </Picker.ItemsSource>
+            </Picker>
+
+            <Label Text="Payment Method" FontSize="14" TextColor="Black" Margin="0,0,0,-10" />
+            <Picker x:Name="pckPaymentMethod" Title="" >
+                <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        <x:String>Credit Card</x:String>
+                        <x:String>Cash</x:String>
+                        <x:String>Bank Transfer</x:String>
+                        <x:String>Cheque</x:String>
+                    </x:Array>
+                </Picker.ItemsSource>
+            </Picker>
+
+            <Label Text="Claimant" FontSize="14" TextColor="Black" Margin="0,0,0,-10" />
+            <Entry x:Name="entClaimant" 
+                   Placeholder="Claimant Name" 
+                   ClearButtonVisibility="WhileEditing" />
+
+
+            <Label Text="Payment Status" FontSize="14" TextColor="Black" Margin="0,0,0,-10" />
+            <Picker x:Name="pckStatus" Title="">
+                <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        <x:String>Pending</x:String>
+                        <x:String>Approved</x:String>
+                        <x:String>Reimbursed</x:String>
+                    </x:Array>
+                </Picker.ItemsSource>
+            </Picker>
+
+
+            <Label Text="Optional info" FontSize="16" TextColor="Black" Margin="0,0,0,-10"/>
+
+            <Entry x:Name="entLocation" 
+                   Placeholder="Location (Optional)" 
+                   ClearButtonVisibility="WhileEditing" />
+
+            <Editor x:Name="edtDescription" 
+                    Placeholder="Additional Description (Optional)" 
+                    AutoSize="TextChanges" 
+                    MinimumHeightRequest="80" />
+
+            <Button Text="Save Expense" 
+                    BackgroundColor="#0078D4" 
+                    TextColor="White" 
+                    CornerRadius="8" 
+                    HeightRequest="50" 
+                    Margin="0,20,0,40"
+                    Clicked="OnSaveExpenseClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CW_Tracker.MainPage"
+             Title="Show Project list">
+
+    <Grid RowDefinitions="Auto, *">
+
+        <Grid Grid.Row="0" ColumnDefinitions="*, Auto" Margin="16,16,16,0" ColumnSpacing="8">
+
+            <SearchBar Grid.Column="0"
+                       x:Name="ProjectSearchBar"
+                       Placeholder="Search by name or date..."
+                       TextChanged="OnSearchBarTextChanged" 
+                       BackgroundColor="White"/>
+
+            <Button Grid.Column="1"
+                    Text="Upload"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    CornerRadius="8"
+                    HeightRequest="45"
+                    Clicked="OnSyncExpensesClicked" />
+        </Grid>
+
+        <Label Grid.Row="2" 
+               Text="Tap a project below to add a new expense." 
+               FontSize="16" 
+               TextColor="Gray" 
+               Margin="16,16,16,8" 
+               HorizontalOptions="Center" />
+
+        <ActivityIndicator Grid.Row="1" 
+                           x:Name="LoadingIndicator" 
+                           IsRunning="False" 
+                           HorizontalOptions="Center" 
+                           VerticalOptions="Center" 
+                           ZIndex="1"/>
+
+        <CollectionView Grid.Row="1" 
+                        x:Name="ProjectsCollection" 
+                        SelectionMode="Single" 
+                        SelectionChanged="OnProjectSelected"
+                        Margin="8">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Margin="8,4" 
+                            Padding="16" 
+                            StrokeThickness="0"
+                            BackgroundColor="White">
+
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="10" />
+                        </Border.StrokeShape>
+
+                        <Border.Shadow>
+                            <Shadow Brush="Black" Offset="0,2" Radius="4" Opacity="0.15" />
+                        </Border.Shadow>
+
+                        <Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto, Auto">
+
+                            <Label Grid.Row="0" Grid.Column="0" 
+                                   Text="{Binding Name}" 
+                                   FontSize="18" 
+                                   FontAttributes="Bold" 
+                                   TextColor="Black"/>
+
+                            <Border Grid.Row="0" Grid.Column="1" 
+                                    BackgroundColor="#E3F2FD" 
+                                    Padding="8,4" 
+                                    StrokeThickness="0">
+                                <Border.StrokeShape>
+                                    <RoundRectangle CornerRadius="5" />
+                                </Border.StrokeShape>
+                                <Label Text="{Binding Status}" FontSize="12" TextColor="#1976D2" FontAttributes="Bold"/>
+                            </Border>
+
+                            <Label Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" 
+                                   Text="{Binding ProjectCode, StringFormat='Code: {0}'}" 
+                                   FontSize="14" 
+                                   TextColor="DarkGray" 
+                                   Margin="0,4,0,0"/>
+
+                            <Label Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2" 
+                                   Text="{Binding Manager, StringFormat='Manager: {0}'}" 
+                                   FontSize="14" 
+                                   TextColor="Gray" />
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>
